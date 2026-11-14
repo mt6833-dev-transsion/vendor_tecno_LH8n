@@ -23805,15 +23805,6 @@ cc_prebuilt_library_shared {
 }
 
 prebuilt_etc_xml {
-    name: "mtk.android.hardware.wifi.supplicant.xml",
-    owner: "tecno",
-    src: "proprietary/vendor/etc/vintf/manifest/mtk.android.hardware.wifi.supplicant.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
     name: "android.hardware.usb@1.2-service-mediatekv2.xml",
     owner: "tecno",
     src: "proprietary/vendor/etc/vintf/manifest/android.hardware.usb@1.2-service-mediatekv2.xml",
@@ -24599,7 +24590,6 @@ cc_prebuilt_binary {
     relative_install_path: "hw",
     soc_specific: true,
 }
-
 
 cc_prebuilt_library_shared {
     name: "libeffect_hal",
